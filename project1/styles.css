@@ -1,0 +1,122 @@
+/* 
+File Name: styles.css
+Name: Chris Cantin
+Date: 3-23-24
+Course: ITWP1050
+*/
+
+/* declares a constant color throughout the page to be referenced later*/
+:root {
+	--white: #ffffff;
+}
+
+/* universal selector */
+
+* {
+	box-sizing: border-box;
+}
+/* determines the font for the site */
+
+body {
+	font-family: Arial, Helvetica, sans-serif;
+}
+/* creates an image header */
+
+.header {
+	background-color: var(--white);
+	background-image: url("images/baseball_headerimage.jpg");
+	background-size: cover;
+	background-position: center;
+	text-align: center;
+	height: 250px;
+	border-radius: 10px;
+	box-shadow: 0 0 25px black inset;
+}
+/* heading tag formatting */
+
+h1 {
+	color: var(--white);
+	padding: 15px;
+}
+
+h2 {
+	text-align: center;
+	padding: 0px;
+}
+/* image formatting + border */
+
+img {
+	border: 3px double black;
+	border-radius: 10px;
+	padding: 5px;
+	width: 100%;
+	height: auto;
+}
+/* id tags */
+
+#awards, #info {
+	text-align: left;
+	font-size: 85%
+}
+
+#retired {
+	color: maroon;
+	font-weight: bold;
+}
+/* class tags */
+
+.highlights {
+	text-align: left;
+	font-size: 85%;
+}
+
+.headlines {
+	font-size: 85%;
+	font-weight: bold;
+	text-align: center;
+}
+
+/* Three unequal columns that float next to eachother */
+
+.column {
+	float: left;
+	padding-top: 10px;
+	padding-right: 10px;
+	width: 30%;
+}
+/* left and right columns */
+
+.column.side {
+	width: 30%;
+	background-color: var(--white);
+}
+
+/* middle column */
+
+.column.middle {
+	width: 40%;
+}
+/* clear floats after the columns */
+
+.row:after {
+	content: "";
+	display: table;
+	clear: both;
+}
+/* makes the three columns stack on top of eachother instad of next to eachother */
+
+@media (max-width: 600px) {
+	.column.side, .column.middle {
+		width: 100%;
+	}
+}
+
+/* centers validation links */
+.footer_validation {
+	padding: 20px;
+	text-align: center;
+	font-size: 11px;
+}
+
+
+	

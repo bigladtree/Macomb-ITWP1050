@@ -1,0 +1,77 @@
+/*
+Chris Cantin
+4-2-24
+ITWP-1050
+More Complex Styling for the poem "To Helen"
+*/
+
+/* carried over code from homework 2 */
+
+body {
+	margin: 25px;
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 1em;
+	text-align: center;
+	line-height: 35px;
+}
+* {
+	color: #d4d4d4;
+}
+
+footer {
+	margin-top: 50px;
+	margin-bottom: 50px;
+	color: #a18915;
+}
+
+img {
+	border: 10px solid transparent;
+	border-radius: 20px;
+	
+}
+
+.source::after {
+	content: '  (external)';
+	color: blue;
+}
+
+/* homework 3 code */
+
+/* background colors*/
+#imageback {
+	background-image: linear-gradient(
+		#bf0b0e,
+		#991215,
+		#59090a
+	);
+}
+
+#textback {
+	background-image: linear-gradient(
+		#962631,
+		#a18915
+		);
+}
+
+/* title formatting */
+@font-face {
+  font-family: 'Great Vibes';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/greatvibes/v18/RWmMoKWR9v4ksMfaWd_JN9XFiaQ.woff2) format('woff2');
+}
+
+h1 {
+	color: #a18915;
+	font-family: 'Great Vibes', sans-serif, Arial;
+	font-size: 50px;
+	white-space: normal;
+	letter-spacing: 3px;
+	text-shadow: 1px 0 10px #FC0;
+	font-variant: normal;
+}
+
+#hrcol, .textcol {
+	color: #a18915
+}

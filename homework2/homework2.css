@@ -1,0 +1,29 @@
+/* 
+Name: Chris Cantin
+Course: ITWP 1050
+Assignment Information: An Excerpt from the Story ""
+*/
+body {
+	margin: 25px;
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 1em;
+	text-align: center;
+}
+* {
+	color: #2F4F4F;
+}
+
+footer {
+	margin-top: 50px;
+	margin-bottom: 50px;
+}
+
+img {
+	border: 1px solid black;
+	border-radius: 10px;
+}
+
+.source::after {
+	content: '  (external)';
+	color: blue;
+}

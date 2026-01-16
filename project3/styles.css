@@ -1,0 +1,136 @@
+/* Filename: styles.css
+   Author: Chris Cantin
+   Course: ITWP1050
+   Assignment: Corvid Photo Gallery
+*/
+/* fonts and colors */
+:root {
+	--pageColor: #6b7b9c;
+}
+
+@font-face {
+	font-family: "lugrasimo";
+	src:
+		url("webfonts/lugrasimo-regular.ttf") format('truetype');
+}
+
+
+/* header */
+
+h1 {
+	font-family: lugrasimo, Arial, Helvetica, sans-serif;
+	text-shadow: #535766 2px 5px;
+	text-align: center;
+	font-size: 50px;
+}
+
+
+/* centers everything */
+	
+* {
+	text-align: center;
+}
+
+
+/* body and footer */
+
+body {
+	font-family: Arial, Helvetica, sans-serif;
+	margin: 3rem;
+	padding: 0;
+	box-sizing: border-box;
+	background: var(--pageColor) url("images/webback1.jpg") no-repeat fixed center;
+	background-size: cover;
+	color: #afb4c4;
+}
+
+footer {
+	font-family: Arial, Helvetica, sans-serif;
+	text-align: center;
+	font-size: .75rem;
+	margin-top: 50px;
+	margin-bottom: 50px;
+}
+/* Hyperlink Pseudoclasses */
+a {
+	text-decoration: underline;
+	color: var(--pageColor);
+}	
+
+a:link {
+	text-decoration: underline;
+	color: var(--pageColor);
+	font-weight: bold;
+}
+
+a:visited {
+	text-decoration: underline;
+	color: #7f5fb3;
+}
+
+a:hover {
+	text-decoration: none;
+	color: #9ab2e6;
+	font-weight: bold;
+}
+
+a:active {
+	text-decoration: #765d9e wavy underline;
+	font-weight: bold;
+}
+
+/* responsive text classes*/
+
+.responsive-text {
+	font-size: 3rem;
+	line-height: 1.5;
+	color: #afb4c4;
+}
+
+p.responsive-text {
+	font-size: 1rem;
+	line-height: 1.5;
+	color: #afb4c4;
+	text-justify: auto;
+}
+
+.image-text {
+	font-size: 1rem;
+	text-align: center;
+	margin-top: 20px;
+}
+
+@media screen and (max-width: 600px) {
+	.responsive-text {
+		font-size: 1.5rem;
+	}
+}
+
+/* the grid */
+
+.container {
+	max-width: 800px;
+	margin: 0 auto;
+	padding: 20px;
+}
+/* note: i changed grid-template-columns value from auto-fill to 3 because i liked how 3 looked better than auto-fill. */
+
+.gallery {
+	display: grid;
+	grid-template-columns: repeat(3, minmax(250px, 1fr));
+	gap: 20px;
+	padding: 10px;
+}
+
+.gallery img {
+	width: 100%;
+	height: auto;
+	border-radius: 8px;
+	box-shadow: 2px 4px 8px 10px rgba(0, 0, 0, 0.1);
+	transition: transform 0.4s ease-in-out;
+}
+
+.gallery img:hover {
+	transform: scale(1.3);
+}
+	
